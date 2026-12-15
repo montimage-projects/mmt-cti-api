@@ -1,0 +1,86 @@
+.markdown-content {
+  font-size: 0.875rem;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  font-weight: 600;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+
+.markdown-content h1 {
+  font-size: 1.25rem;
+}
+
+.markdown-content h2 {
+  font-size: 1.125rem;
+}
+
+.markdown-content h3 {
+  font-size: 1rem;
+}
+
+.markdown-content p {
+  margin-bottom: 0.75em;
+}
+
+.markdown-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+}
+
+.markdown-content th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.5em;
+  border: 1px solid #e5e7eb;
+}
+
+.markdown-content td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5em;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 1.5em;
+  margin: 0.5em 0;
+}
+
+.markdown-content li {
+  margin: 0.25em 0;
+}
+
+.markdown-content blockquote {
+  border-left: 3px solid #e5e7eb;
+  padding-left: 1em;
+  color: #6b7280;
+  margin: 1em 0;
+}
+
+.markdown-content strong, 
+.markdown-content b {
+  font-weight: 600;
+}
+
+/* Add this at the end of your markdown.css file */
+.text-white .markdown-content {
+  color: white;
+}
+
+.text-white .markdown-content a {
+  color: #90cdf4;
+}
+
+.text-white .markdown-content blockquote {
+  color: #e2e8f0;
+  border-color: #4a5568;
+}
+
+.text-white .markdown-content code {
+  background-color: rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "user": "admin",
+    "question": "Show top dangerous IPs",
+    "answer": "192.168.0.59, 10.10.10.10",
+    "timestamp": "2025-07-10T12:00:00Z"
+  }
+]

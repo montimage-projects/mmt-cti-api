@@ -1,0 +1,8 @@
+[
+  {
+    "username": "admin",
+    "password": "$2b$10$hash...", 
+    "email": "admin@example.com",
+    "role": "admin"
+  }
+]

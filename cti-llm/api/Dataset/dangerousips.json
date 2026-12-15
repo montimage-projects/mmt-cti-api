@@ -1,0 +1,21 @@
+[
+  { "ip": "192.168.0.59", "score": 95, "source": "mmt", "first_seen": "2025-08-24T08:00:00Z", "last_seen": "2025-08-24T11:00:00Z", "count": 5, "enrich_status": "done" },
+  { "ip": "10.10.10.10", "score": 80, "source": "honeypot", "first_seen": "2025-08-24T08:10:00Z", "last_seen": "2025-08-24T08:10:00Z", "count": 1, "enrich_status": "pending" },
+  { "ip": "203.0.113.45", "score": 90, "source": "app", "first_seen": "2025-08-24T08:20:00Z", "last_seen": "2025-08-24T09:20:00Z", "count": 3, "enrich_status": "done" },
+  { "ip": "198.51.100.12", "score": 85, "source": "mmt", "first_seen": "2025-08-24T08:30:00Z", "last_seen": "2025-08-24T10:30:00Z", "count": 2, "enrich_status": "done" },
+  { "ip": "192.0.2.77", "score": 88, "source": "honeypot", "first_seen": "2025-08-24T08:40:00Z", "last_seen": "2025-08-24T09:40:00Z", "count": 4, "enrich_status": "pending" },
+  { "ip": "203.0.113.46", "score": 70, "source": "app", "first_seen": "2025-08-24T08:50:00Z", "last_seen": "2025-08-24T09:50:00Z", "count": 2, "enrich_status": "done" },
+  { "ip": "192.168.0.60", "score": 92, "source": "mmt", "first_seen": "2025-08-24T09:00:00Z", "last_seen": "2025-08-24T10:00:00Z", "count": 3, "enrich_status": "done" },
+  { "ip": "198.51.100.13", "score": 65, "source": "honeypot", "first_seen": "2025-08-24T09:10:00Z", "last_seen": "2025-08-24T09:10:00Z", "count": 1, "enrich_status": "pending" },
+  { "ip": "192.0.2.78", "score": 97, "source": "app", "first_seen": "2025-08-24T09:20:00Z", "last_seen": "2025-08-24T10:20:00Z", "count": 5, "enrich_status": "done" },
+  { "ip": "203.0.113.47", "score": 75, "source": "mmt", "first_seen": "2025-08-24T09:30:00Z", "last_seen": "2025-08-24T10:30:00Z", "count": 2, "enrich_status": "done" },
+  { "ip": "192.168.0.61", "score": 60, "source": "honeypot", "first_seen": "2025-08-24T09:40:00Z", "last_seen": "2025-08-24T09:40:00Z", "count": 1, "enrich_status": "pending" },
+  { "ip": "198.51.100.14", "score": 78, "source": "app", "first_seen": "2025-08-24T09:50:00Z", "last_seen": "2025-08-24T10:50:00Z", "count": 2, "enrich_status": "done" },
+  { "ip": "192.0.2.79", "score": 99, "source": "mmt", "first_seen": "2025-08-24T10:00:00Z", "last_seen": "2025-08-24T11:00:00Z", "count": 6, "enrich_status": "done" },
+  { "ip": "203.0.113.48", "score": 82, "source": "honeypot", "first_seen": "2025-08-24T10:10:00Z", "last_seen": "2025-08-24T10:10:00Z", "count": 1, "enrich_status": "pending" },
+  { "ip": "192.168.0.62", "score": 68, "source": "app", "first_seen": "2025-08-24T10:20:00Z", "last_seen": "2025-08-24T10:20:00Z", "count": 1, "enrich_status": "done" },
+  { "ip": "198.51.100.15", "score": 73, "source": "mmt", "first_seen": "2025-08-24T10:30:00Z", "last_seen": "2025-08-24T11:30:00Z", "count": 2, "enrich_status": "done" },
+  { "ip": "192.0.2.80", "score": 94, "source": "honeypot", "first_seen": "2025-08-24T10:40:00Z", "last_seen": "2025-08-24T10:40:00Z", "count": 1, "enrich_status": "pending" },
+  { "ip": "203.0.113.49", "score": 76, "source": "app", "first_seen": "2025-08-24T10:50:00Z", "last_seen": "2025-08-24T11:50:00Z", "count": 2, "enrich_status": "done" },
+  { "ip": "192.168.0.63", "score": 62, "source": "mmt", "first_seen": "2025-08-24T11:00:00Z", "last_seen": "2025-08-24T11:00:00Z", "count": 1, "enrich_status": "done" }
+]

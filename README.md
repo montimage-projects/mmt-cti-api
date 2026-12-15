@@ -5,3 +5,6 @@ Its [Swagger](https://swagger.io/) description is available [here](./cti-checker
 
 <img src="cti-checker/imgs/swagger.png"/>
 
+## LLM-based CTI platform
+
+[`cti-llm/`](./cti-llm) holds the full-stack CTI admin platform (React UI, Node.js API, MongoDB, Ollama LLM) that consumes this API's data. See its [README](./cti-llm/README.md).

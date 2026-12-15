@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-07-10T10:00:00Z",
+    "severity": "high",
+    "message": "SSH brute force detected",
+    "sensor": "sensor-1",
+    "source_ip": "192.168.0.59",
+    "event_type": "attack"
+  },
+  {
+    "timestamp": "2025-07-10T11:00:00Z",
+    "severity": "medium",
+    "message": "Port scan detected",
+    "sensor": "sensor-2",
+    "source_ip": "192.168.0.100",
+    "event_type": "scan"
+  }
+]

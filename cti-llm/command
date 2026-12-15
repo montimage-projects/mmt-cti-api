@@ -1,0 +1,28 @@
+sudo docker-compose up --build -d   
+sudo docker-compose down -v 
+sudo docker exec -it cti-llm_ollama_1 ollama pull gemma3
+sudo docker-compose logs -f 
+
+sudo docker exec -it cti-llm_api_1 bash
+#bash: 
+node src/services/honeypot_ingest.js
+node src/services/ip_enrich.js
+node src/services/mmt.js
+sudo docker rm $(sudo docker ps -aq -f status=exited)
+
+sudo docker cp api/Dataset/. cti-llm_db_1:/tmp/Dataset/
+
+sudo docker exec -it cti-llm_db_1 bash
+
+mongoimport --db cti_platform --collection applogs --file /tmp/Dataset/applogs.json --jsonArray
+mongoimport --db cti_platform --collection dangerousips --file /tmp/Dataset/dangerousips.json --jsonArray
+mongoimport --db cti_platform --collection enrichedips --file /tmp/Dataset/enrichedips.json --jsonArray
+mongoimport --db cti_platform --collection honeypotEvents --file /tmp/Dataset/honeypotEvents.json --jsonArray
+mongoimport --db cti_platform --collection HoneypotLog --file /tmp/Dataset/honeypotlogs.json --jsonArray
+mongoimport --db cti_platform --collection weakcredentials --file /tmp/Dataset/weakcredentials.json --jsonArray
+mongoimport --db cti_platform --collection applogs --file /tmp/Dataset/mmt/alerts_mmt.json --jsonArray
+
+
+
+
+sudo docker image prune -f
