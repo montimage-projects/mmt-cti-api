@@ -1,0 +1,4 @@
+*.log
+.env
+.envnode_modules/
+api/Dataset/honeypot/dionaea.sqlite

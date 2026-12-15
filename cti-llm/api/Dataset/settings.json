@@ -1,0 +1,10 @@
+[
+  {
+    "key": "abuseipdb_key",
+    "value": "your-abuseipdb-key"
+  },
+  {
+    "key": "ollama_api_url",
+    "value": "http://ollama:11434"
+  }
+]

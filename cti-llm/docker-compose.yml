@@ -1,0 +1,86 @@
+version: "3.8"
+
+services:
+  api:
+    build:
+      context: ./api
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./api:/app
+    environment:
+      - MONGODB_URI=${MONGODB_URI}
+      - ABUSEIPDB_KEY=${ABUSEIPDB_KEY}
+      - OLLAMA_API_URL=${OLLAMA_API_URL}
+      - PORT=5000
+      - LOG_FILE=${LOG_FILE}
+      - DIONAEA_DB_PATH=${DIONAEA_DB_PATH}
+      - HERALDING_LOG_PATH=${HERALDING_LOG_PATH}
+      - JWT_SECRET=${JWT_SECRET}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - APP_URL=${APP_URL}
+    depends_on:
+      - db
+      - ollama
+    networks:
+      - llmnet
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    
+  ui:
+    build:
+      context: ./UI
+      args:
+        VITE_REACT_APP_API_URL: http://localhost:5000/api
+    ports:
+      - "3000:80"
+    environment:
+      - VITE_REACT_APP_API_URL=http://localhost:5000/api
+    depends_on:
+      - api
+    networks:
+      - llmnet
+    restart: unless-stopped
+
+  db:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongodata:/data/db
+    networks:
+      - llmnet
+    # healthcheck:
+    #   test: ["CMD", "mongo", "--eval", "db.adminCommand('ping')"]
+    #   interval: 10s
+    #   timeout: 5s
+    #   retries: 5
+
+  ollama:
+    image: ollama/ollama
+    ports:
+      - "11435:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    # entrypoint: ["/bin/bash", "-c", "ollama pull gemma3 || true; ollama serve"]
+    restart: unless-stopped
+    networks:
+      - llmnet
+    # healthcheck:
+    #   test: ["CMD", "curl", "-f", "http://ollama:11434"]
+    #   interval: 10s
+    #   timeout: 5s
+    #   retries: 5
+
+volumes:
+  mongodata:
+  ollama_data:
+
+networks:
+  llmnet:
+    driver: bridge
